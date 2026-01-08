@@ -1,0 +1,88 @@
+Artifact ID =
+The artifactId is the unique name for a specific project or module within an organization in a Maven project.
+
+
+Group ID =
+The groupId in a Maven project is a unique identifier that specifies the organization or group responsible for the project.
+It is a core component of the project's coordinates,
+which uniquely identify the artifact across the entire Maven ecosystem.
+
+
+System.setProperty("webdriver.chrome.driver", "resources/chromedriver.exe");
+
+==========================================================================================================================
+
+Section 5
+============
+
+<button class="submit signInBtn" type="submit">Sign In</button>
+Here, for button we have 2 classes, you can give any one
+
+<p class="error">* Incorrect username or password </p>
+CSS Selector => tagname.classname
+Ex:  input#inputUsername
+
+For without classname,id,name
+Generic Syntax = Tagname[attribute='value']
+Ex: Input[placeholder='Username']
+
+
+Tools
+=====
+ChroPath
+SelectorHub
+
+Implicit wait
+driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
+
+
+To Validate cssSelector that the selector/element is valid in console
+$('')
+
+driver.findElement(By.linkText("Forgot your password?")).click();
+
+
+Xpath
+======
+//Tagname[@attribute='value']
+
+
+For xpath validation in console
+==================================
+$x('')
+
+
+//For accessing the second element by index
+=========================================
+//input[@type='text'][2]
+
+
+For xpath validation in console
+===============================
+$x("//input[@type='text']")
+
+$x("//input[@type='text'][2]")
+
+
+
+Indexing using cssSelector
+==========================
+input[type='text']:nth-child(2)
+
+$("")
+In case of hidden attribute sometime, it will not work, we need to identify properly
+$("input[type='text']:nth-child(2)")
+
+
+Xpath with Parent-Child
+=====================
+
+//form/h2
+
+//form/input[3]
+
+
+For css parent-child
+=====================
+form p
+
